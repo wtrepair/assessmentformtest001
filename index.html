@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Business Tech Stack Assessment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0;
+      background: #f6f6f6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+      background: #ffffff;
+    }
+    h1 {
+      margin-top: 0;
+    }
+    fieldset {
+      border: 1px solid #ddd;
+      margin: 1.5rem 0;
+      padding: 1rem 1.5rem;
+    }
+    legend {
+      font-weight: 600;
+      padding: 0 0.5rem;
+    }
+    .form-row {
+      margin-bottom: 1rem;
+    }
+    .form-row label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 0.25rem;
+    }
+    .help-text {
+      display: block;
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.25rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      padding: 0.4rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 0.95rem;
+    }
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+    .checkbox-group,
+    .radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-top: 0.25rem;
+    }
+    .checkbox-group label,
+    .radio-group label {
+      font-weight: 400;
+    }
+    button[type="submit"] {
+      padding: 0.6rem 1.4rem;
+      font-size: 1rem;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Business Tech Stack Assessment</h1>
+    <p>Please complete this assessment so we can understand your current setup and where we can help.</p>
+
+    <form action="#" method="post">
+      <!-- A. Contact & Business Basics -->
+      <fieldset>
+        <legend>A. Contact & Business Basics</legend>
+
+        <!-- Q1 -->
+        <div class="form-row">
+          <label for="q1">Q1. Main contact name</label>
+          <span class="help-text">Who will be our main contact person?</span>
+          <input type="text" id="q1" name="main_contact_name" />
+        </div>
+
+        <!-- Q2 -->
+        <div class="form-row">
+          <label for="q2">Q2. Your role in the business</label>
+          <select id="q2" name="role">
+            <option value="">Select one...</option>
+            <option>Owner / founder</option>
+            <option>Co-owner / partner</option>
+            <option>General manager</option>
+            <option>Office / operations manager</option>
+            <option>Marketing / sales lead</option>
+            <option>Admin / support staff</option>
+            <option>Other (please specify)</option>
+          </select>
+        </div>
+
+        <!-- Q3 -->
+        <div class="form-row">
+          <label for="q3">Q3. Best phone number</label>
+          <input type="tel" id="q3" name="best_phone" />
+        </div>
+
+        <!-- Q4 -->
+        <div class="form-row">
+          <label for="q4">Q4. Best email address</label>
+          <input type="email" id="q4" name="best_email" />
+        </div>
+
+        <!-- Q5 -->
+        <div class="form-row">
+          <label for="q5">Q5. Legal business name</label>
+          <input type="text" id="q5" name="legal_business_name" />
+        </div>
+
+        <!-- Q6 -->
+        <div class="form-row">
+          <label for="q6">Q6. Name you normally trade under (if different)</label>
+          <input type="text" id="q6" name="trade_name" />
+        </div>
+
+        <!-- Q7 -->
+        <div class="form-row">
+          <label for="q7">Q7. Industry / primary business type</label>
+          <select id="q7" name="industry">
+            <option value="">Select one...</option>
+            <option>Construction / trades (plumbing, electrical, HVAC, etc.)</option>
+            <option>Home services (cleaning, lawn care, pest control, etc.)</option>
+            <option>Professional services (consulting, legal, accounting, etc.)</option>
+            <option>Retail / shopfront</option>
+            <option>Hospitality / food & drink</option>
+            <option>Health / wellness / beauty</option>
+            <option>Automotive (repair, detailing, towing)</option>
+            <option>Manufacturing / industrial</option>
+            <option>Non-profit / community organization</option>
+            <option>Online-only / e-commerce</option>
+            <option>Other (please specify)</option>
+          </select>
+        </div>
+
+        <!-- Q8 -->
+        <div class="form-row">
+          <label for="q8">Q8. Where do you mainly serve customers?</label>
+          <select id="q8" name="service_area">
+            <option value="">Select one...</option>
+            <option>Local – single town/city</option>
+            <option>Local – several nearby towns</option>
+            <option>Regional – within the province</option>
+            <option>Across Canada</option>
+            <option>Canada and USA</option>
+            <option>Online only / no physical location</option>
+          </select>
+        </div>
+
+        <!-- Q9 -->
+        <div class="form-row">
+          <label for="q9">Q9. How many years have you been in business?</label>
+          <select id="q9" name="years_in_business">
+            <option value="">Select one...</option>
+            <option>Not launched yet (pre-start)</option>
+            <option>Less than 1 year</option>
+            <option>1–3 years</option>
+            <option>3–5 years</option>
+            <option>5–10 years</option>
+            <option>10+ years</option>
+          </select>
+        </div>
+
+        <!-- Q10 -->
+        <div class="form-row">
+          <label for="q10">Q10. Approximate team size (including owners)</label>
+          <select id="q10" name="team_size">
+            <option value="">Select one...</option>
+            <option>Just me (solo)</option>
+            <option>2–4 people</option>
+            <option>5–9 people</option>
+            <option>10–19 people</option>
+            <option>20–49 people</option>
+            <option>50+ people</option>
+          </select>
+        </div>
+
+        <!-- Q11 -->
+        <div class="form-row">
+          <label for="q11">Q11. Approximate annual revenue (optional)</label>
+          <select id="q11" name="annual_revenue">
+            <option value="">Select one...</option>
+            <option>Prefer not to say</option>
+            <option>Under $100,000</option>
+            <option>$100,000–$249,999</option>
+            <option>$250,000–$499,999</option>
+            <option>$500,000–$999,999</option>
+            <option>$1M–$2.9M</option>
+            <option>$3M+</option>
+          </select>
+        </div>
+
+        <!-- Q12 -->
+        <div class="form-row">
+          <label for="q12">Q12. In 1–2 sentences, what does your business do?</label>
+          <textarea id="q12" name="business_description"></textarea>
+        </div>
+      </fieldset>
+
+      <!-- B. Current Online Presence -->
+      <fieldset>
+        <legend>B. Current Online Presence</legend>
+
+        <!-- Q13 -->
+        <div class="form-row">
+          <label for="q13">Q13. Do you currently have a website?</label>
+          <select id="q13" name="have_website">
+            <option value="">Select one...</option>
+            <option>Yes – live and in use</option>
+            <option>Yes – but it’s not really finished</option>
+            <option>No – we don’t have a website yet</option>
+          </select>
+        </div>
+
+        <!-- Q14 -->
+        <div class="form-row">
+          <label for="q14">Q14. What is your main website address (URL)?</label>
+          <span class="help-text">Leave blank if you do not have a website yet.</span>
+          <input type="text" id="q14" name="website_url" />
+        </div>
+
+        <!-- Q15 -->
+        <div class="form-row">
+          <label for="q15">Q15. How was your current website created?</label>
+          <select id="q15" name="website_created">
+            <option value="">Select one...</option>
+            <option>I built it myself with a website builder (Wix, Squarespace, etc.)</option>
+            <option>I built it myself with WordPress or similar</option>
+            <option>A freelancer built it for us</option>
+            <option>A marketing/website agency built it for us</option>
+            <option>Friend / family member built it</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+
+        <!-- Q16 -->
+        <div class="form-row">
+          <label for="q16">Q16. Who mainly looks after your website right now?</label>
+          <select id="q16" name="website_maintainer">
+            <option value="">Select one...</option>
+            <option>I do everything myself</option>
+            <option>Someone on my team</option>
+            <option>Our current web designer / agency</option>
+            <option>Friend or family member</option>
+            <option>No one – it rarely gets updated</option>
+            <option>I don’t have access / I’m not sure</option>
+          </select>
+        </div>
+
+        <!-- Q17 -->
+        <div class="form-row">
+          <label for="q17">Q17. How well is your current website working for you?</label>
+          <select id="q17" name="website_satisfaction">
+            <option value="">Select one...</option>
+            <option>Working well – just needs small tweaks</option>
+            <option>Okay – but could be better</option>
+            <option>Outdated – needs a full refresh</option>
+            <option>Not working / broken / missing information</option>
+            <option>We don’t have a website</option>
+          </select>
+        </div>
+
+        <!-- Q18 -->
+        <div class="form-row">
+          <label for="q18">Q18. Do you know who hosts your website?</label>
+          <select id="q18" name="website_host">
+            <option value="">Select one...</option>
+            <option>Wix</option>
+            <option>Squarespace</option>
+            <option>Shopify</option>
+            <option>GoDaddy</option>
+            <option>WordPress.com</option>
+            <option>Bluehost / HostGator / similar</option>
+            <option>My IT person / agency handles it</option>
+            <option>Not sure</option>
+            <option>No website yet</option>
+          </select>
+        </div>
+
+        <!-- Q19 -->
+        <div class="form-row">
+          <label for="q19">Q19. Do you currently see reports about website visitors or Google searches?</label>
+          <select id="q19" name="website_reports">
+            <option value="">Select one...</option>
+            <option>Yes – I regularly check reports</option>
+            <option>I have access but rarely look</option>
+            <option>I think something is set up but I don’t see reports</option>
+            <option>No – I don’t get any stats or reports</option>
+          </select>
+        </div>
+
+        <!-- Q20 -->
+        <div class="form-row">
+          <label for="q20">Q20. What best describes your business email setup?</label>
+          <select id="q20" name="email_setup">
+            <option value="">Select one...</option>
+            <option>We use free addresses (Gmail, Outlook, Yahoo, etc.)</option>
+            <option>We use email from our internet provider (e.g., @bell, @rogers, etc.)</option>
+            <option>We use email at our own domain (e.g., yourname@yourbusiness.com)</option>
+            <option>Mix of personal emails and business-domain emails</option>
+            <option>We mainly use phone/text, not much email</option>
+          </select>
+        </div>
+
+        <!-- Q21 -->
+        <div class="form-row">
+          <label for="q21">Q21. About how many people need a business email address today?</label>
+          <select id="q21" name="email_users">
+            <option value="">Select one...</option>
+            <option>Just me</option>
+            <option>2–4 people</option>
+            <option>5–9 people</option>
+            <option>10–19 people</option>
+            <option>20+ people</option>
+          </select>
+        </div>
+
+        <!-- Q22 -->
+        <div class="form-row">
+          <label for="q22">Q22. Do you manage your Google / Bing / Apple Maps business listings?</label>
+          <select id="q22" name="maps_listings">
+            <option value="">Select one...</option>
+            <option>Yes – I actively update them</option>
+            <option>They’re set up but rarely updated</option>
+            <option>I think they exist but I didn’t set them up</option>
+            <option>I don’t know if we have any listings</option>
+          </select>
+        </div>
+
+        <!-- Q23 -->
+        <div class="form-row">
+          <label for="q23">Q23. Overall, how happy are you with your online presence?</label>
+          <select id="q23" name="online_presence_satisfaction">
+            <option value="">Select one...</option>
+            <option>Very happy</option>
+            <option>Mostly happy</option>
+            <option>Neutral / not sure</option>
+            <option>Not happy – needs work</option>
+            <option>We’re basically starting from zero</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- C. Phones & Communication -->
+      <fieldset>
+        <legend>C. Phones & Communication</legend>
+
+        <!-- Q24 -->
+        <div class="form-row">
+          <label>Q24. How do customers usually contact you first?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Phone call" /> Phone call</label>
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Text / SMS or messaging apps" /> Text / SMS or messaging apps (WhatsApp, etc.)</label>
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Website contact form" /> Website contact form</label>
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Email" /> Email</label>
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Social media messages" /> Social media messages (DMs)</label>
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Walk-ins" /> Walk-ins</label>
+            <label><input type="checkbox" name="customer_contact_methods[]" value="Referrals / word of mouth only" /> Referrals / word of mouth only</label>
+          </div>
+        </div>
+
+        <!-- Q25 -->
+        <div class="form-row">
+          <label for="q25">Q25. Do you currently have a dedicated business phone number?</label>
+          <select id="q25" name="dedicated_business_number">
+            <option value="">Select one...</option>
+            <option>Yes – separate business number</option>
+            <option>No – they call/text my personal cell</option>
+            <option>We use both, depending on the situation</option>
+          </select>
+        </div>
+
+        <!-- Q26 -->
+        <div class="form-row">
+          <label for="q26">Q26. What type of phone setup do you mainly use today?</label>
+          <select id="q26" name="phone_setup">
+            <option value="">Select one...</option>
+            <option>Personal cell phone only</option>
+            <option>Single business cellphone shared by the team</option>
+            <option>Traditional landline from the phone company</option>
+            <option>Phone line bundled with cable/internet</option>
+            <option>Cloud / VoIP phone system (phones or apps over the internet)</option>
+            <option>Mix of several of these</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+
+        <!-- Q27 -->
+        <div class="form-row">
+          <label for="q27">Q27. How are calls handled when you are busy or after hours?</label>
+          <select id="q27" name="after_hours_calls">
+            <option value="">Select one...</option>
+            <option>Calls always go straight to my cell</option>
+            <option>Basic voicemail only</option>
+            <option>Forwarded to another team member</option>
+            <option>We use a phone menu / auto-attendant</option>
+            <option>We use an answering service / call centre</option>
+            <option>We often miss calls and call back later</option>
+          </select>
+        </div>
+
+        <!-- Q28 -->
+        <div class="form-row">
+          <label>Q28. Which of these phone features are you using today?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="phone_features_current[]" value="Voicemail" /> Voicemail</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Voicemail sent to email" /> Voicemail sent to email (audio file)</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Voicemail transcribed to text" /> Voicemail transcribed to text</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Different greetings" /> Different greetings for business hours vs after hours</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Call forwarding" /> Call forwarding to another number</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Multiple phones ringing" /> Multiple phones ringing at once (ring groups)</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Call recording" /> Call recording</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Phone menu" /> Phone menu (“Press 1 for…”)</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="Call queue / hold music" /> Call queue / hold music</label>
+            <label><input type="checkbox" name="phone_features_current[]" value="None" /> None of these – just basic calling</label>
+          </div>
+        </div>
+
+        <!-- Q29 -->
+        <div class="form-row">
+          <label>Q29. Which of these phone features would you like to have in future?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="phone_features_future[]" value="Voicemail sent to email" /> Voicemail sent to email</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Voicemail transcribed to text" /> Voicemail transcribed to text</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Separate greetings" /> Separate greetings for hours / after hours / holidays</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Call forwarding / rollover" /> Call forwarding / rollover to another number</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Multiple phones ringing" /> Multiple phones ringing at once</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Call recording and history" /> Call recording and call history</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Phone menu" /> Phone menu (“Press 1 for sales, 2 for service…”)</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Call queue / hold music" /> Call queue / hold music</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Texting from business number" /> Texting from our business number</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Video calls / meetings" /> Video calls / meetings</label>
+            <label><input type="checkbox" name="phone_features_future[]" value="Not sure – please recommend" /> I’m not sure – please recommend</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- D. Money, Accounting & Payroll -->
+      <fieldset>
+        <legend>D. Money, Accounting & Payroll</legend>
+
+        <!-- Q30 -->
+        <div class="form-row">
+          <label for="q30">Q30. How do you currently track income and expenses?</label>
+          <select id="q30" name="accounting_method">
+            <option value="">Select one...</option>
+            <option>QuickBooks Online</option>
+            <option>QuickBooks Desktop</option>
+            <option>Another accounting software (Xero, Sage, etc.)</option>
+            <option>Excel / Google Sheets</option>
+            <option>Paper ledger / notebooks</option>
+            <option>Bank statements + receipts only</option>
+            <option>We are just getting started</option>
+          </select>
+        </div>
+
+        <!-- Q31 -->
+        <div class="form-row">
+          <label for="q31">Q31. Who mainly handles bookkeeping and financial records?</label>
+          <select id="q31" name="bookkeeping_owner">
+            <option value="">Select one...</option>
+            <option>I do it myself</option>
+            <option>An employee on my team</option>
+            <option>An external bookkeeper or accountant</option>
+            <option>Friend / family member</option>
+            <option>No one regularly maintains it</option>
+          </select>
+        </div>
+
+        <!-- Q32 -->
+        <div class="form-row">
+          <label for="q32">Q32. How up-to-date are your books right now?</label>
+          <select id="q32" name="books_recency">
+            <option value="">Select one...</option>
+            <option>Up to date within the last month</option>
+            <option>1–3 months behind</option>
+            <option>3–6 months behind</option>
+            <option>More than 6 months behind</option>
+            <option>We haven’t really started yet</option>
+          </select>
+        </div>
+
+        <!-- Q33 -->
+        <div class="form-row">
+          <label for="q33">Q33. Do you currently send invoices or quotes from a system?</label>
+          <select id="q33" name="invoicing_method">
+            <option value="">Select one...</option>
+            <option>Yes – from my accounting software</option>
+            <option>Yes – from another system (job/booking app, CRM, etc.)</option>
+            <option>I make invoices manually in Word / Excel / PDF</option>
+            <option>We mostly take payment on the spot (card reader, POS, cash)</option>
+            <option>We rarely or never invoice</option>
+          </select>
+        </div>
+
+        <!-- Q34 -->
+        <div class="form-row">
+          <label for="q34">Q34. Do you run payroll for employees?</label>
+          <select id="q34" name="run_payroll">
+            <option value="">Select one...</option>
+            <option>Yes – regularly</option>
+            <option>Sometimes – only when needed</option>
+            <option>No employees yet</option>
+            <option>Not yet, but planning to add employees soon</option>
+          </select>
+        </div>
+
+        <!-- Q35 -->
+        <div class="form-row">
+          <label for="q35">Q35. If you run payroll, which setup best describes you?</label>
+          <select id="q35" name="payroll_setup">
+            <option value="">Select one...</option>
+            <option>Payroll inside my accounting software (e.g., QuickBooks)</option>
+            <option>Separate payroll provider / service</option>
+            <option>Manual payroll (cheques + CRA remittances by hand)</option>
+            <option>My accountant handles everything</option>
+            <option>Not sure how it’s done</option>
+            <option>Not applicable / no payroll</option>
+          </select>
+        </div>
+
+        <!-- Q36 -->
+        <div class="form-row">
+          <label>Q36. What are your biggest pain points with money and admin right now?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="money_pain_points[]" value="Time" /> It takes too much of my time</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="Profit visibility" /> Hard to tell if we are truly profitable</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="Taxes" /> Keeping up with taxes and government remittances (HST, payroll, etc.)</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="Payroll" /> Managing payroll and staff hours</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="Late payments" /> Chasing late payments</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="Integrations" /> Our systems don’t talk to each other</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="No issues" /> No major issues right now</label>
+            <label><input type="checkbox" name="money_pain_points[]" value="Other" /> Other (I will explain later)</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- E. Branding, Print & Content -->
+      <fieldset>
+        <legend>E. Branding, Print & Content</legend>
+
+        <!-- Q37 -->
+        <div class="form-row">
+          <label for="q37">Q37. Do you currently have a logo you are happy with?</label>
+          <select id="q37" name="logo_status">
+            <option value="">Select one...</option>
+            <option>Yes – we have a logo we love</option>
+            <option>Yes – but it could use a refresh</option>
+            <option>We have something basic / DIY</option>
+            <option>We don’t have a logo yet</option>
+          </select>
+        </div>
+
+        <!-- Q38 -->
+        <div class="form-row">
+          <label for="q38">Q38. Do you have clear brand colours and fonts that you use consistently?</label>
+          <select id="q38" name="brand_guide">
+            <option value="">Select one...</option>
+            <option>Yes – we have a brand guide and follow it</option>
+            <option>We have general colours but no formal guide</option>
+            <option>Everything looks a bit different in different places</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+
+        <!-- Q39 -->
+        <div class="form-row">
+          <label>Q39. Which brand assets do you already have?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="brand_assets[]" value="High-res logo" /> High-resolution logo files</label>
+            <label><input type="checkbox" name="brand_assets[]" value="Logo versions" /> Logo in different versions (colour, black & white, icon only)</label>
+            <label><input type="checkbox" name="brand_assets[]" value="Business card design" /> Business card design</label>
+            <label><input type="checkbox" name="brand_assets[]" value="Letterhead" /> Letterhead / document templates</label>
+            <label><input type="checkbox" name="brand_assets[]" value="Email signature" /> Email signature design</label>
+            <label><input type="checkbox" name="brand_assets[]" value="Social media images" /> Social media profile and cover images</label>
+            <label><input type="checkbox" name="brand_assets[]" value="Signage designs" /> Vehicle / site signage designs</label>
+            <label><input type="checkbox" name="brand_assets[]" value="None" /> None of these – starting from scratch</label>
+          </div>
+        </div>
+
+        <!-- Q40 -->
+        <div class="form-row">
+          <label>Q40. Which printed items do you currently use or expect to need soon?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="printed_items[]" value="Business cards" /> Business cards</label>
+            <label><input type="checkbox" name="printed_items[]" value="Brochures / rack cards" /> Brochures / rack cards</label>
+            <label><input type="checkbox" name="printed_items[]" value="Postcards / mailers" /> Postcards / mailers</label>
+            <label><input type="checkbox" name="printed_items[]" value="Stickers / labels" /> Stickers / labels</label>
+            <label><input type="checkbox" name="printed_items[]" value="Flyers / door hangers" /> Flyers / door hangers</label>
+            <label><input type="checkbox" name="printed_items[]" value="Yard signs / site signs / banners" /> Yard signs / site signs / banners</label>
+            <label><input type="checkbox" name="printed_items[]" value="Printed invoices / estimate forms" /> Printed invoices / estimate forms</label>
+            <label><input type="checkbox" name="printed_items[]" value="Other" /> Other (please specify)</label>
+          </div>
+        </div>
+
+        <!-- Q41 -->
+        <div class="form-row">
+          <label for="q41">Q41. Where do your brand files (logos, templates, etc.) live today?</label>
+          <select id="q41" name="brand_files_location">
+            <option value="">Select one...</option>
+            <option>Shared folder (Google Drive, Dropbox, OneDrive, etc.)</option>
+            <option>On my computer only</option>
+            <option>With our designer / agency</option>
+            <option>Scattered across emails and devices</option>
+            <option>We don’t really have brand files yet</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- F. Marketing & Advertising -->
+      <fieldset>
+        <legend>F. Marketing & Advertising</legend>
+
+        <!-- Q42 -->
+        <div class="form-row">
+          <label>Q42. What have been your main ways of getting customers so far?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="customer_sources[]" value="Word of mouth / referrals" /> Word of mouth / referrals</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Repeat customers" /> Repeat customers</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Google search/maps" /> People finding us on Google search/maps</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Social media" /> Social media</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Walk-in traffic" /> Walk-in traffic / location visibility</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Print advertising" /> Print advertising (flyers, mailers, local papers, etc.)</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Online ads" /> Online ads (Google, Facebook, Instagram, etc.)</label>
+            <label><input type="checkbox" name="customer_sources[]" value="Partnerships / contracts / tenders" /> Partnerships / contracts / tenders</label>
+          </div>
+        </div>
+
+        <!-- Q43 -->
+        <div class="form-row">
+          <label>Q43. Which online platforms do you actively use for your business?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="online_platforms[]" value="Google Business Profile" /> Google Business Profile</label>
+            <label><input type="checkbox" name="online_platforms[]" value="Facebook page" /> Facebook page</label>
+            <label><input type="checkbox" name="online_platforms[]" value="Instagram" /> Instagram</label>
+            <label><input type="checkbox" name="online_platforms[]" value="TikTok" /> TikTok</label>
+            <label><input type="checkbox" name="online_platforms[]" value="LinkedIn" /> LinkedIn</label>
+            <label><input type="checkbox" name="online_platforms[]" value="YouTube" /> YouTube</label>
+            <label><input type="checkbox" name="online_platforms[]" value="Online marketplace" /> Online marketplace (Amazon, Etsy, etc.)</label>
+            <label><input type="checkbox" name="online_platforms[]" value="None" /> We don’t really use social media for business</label>
+          </div>
+        </div>
+
+        <!-- Q44 -->
+        <div class="form-row">
+          <label for="q44">Q44. Have you run paid ads in the last 12 months?</label>
+          <select id="q44" name="paid_ads_recent">
+            <option value="">Select one...</option>
+            <option>Yes – we manage them ourselves</option>
+            <option>Yes – an agency or marketing person manages them</option>
+            <option>We tried in the past but not currently running ads</option>
+            <option>No – we’ve never run paid ads</option>
+          </select>
+        </div>
+
+        <!-- Q45 -->
+        <div class="form-row">
+          <label for="q45">Q45. If you run or ran ads, roughly how much do you spend in a typical month?</label>
+          <select id="q45" name="ad_spend">
+            <option value="">Select one...</option>
+            <option>Less than $200 per month</option>
+            <option>$200–$499 per month</option>
+            <option>$500–$999 per month</option>
+            <option>$1,000–$2,499 per month</option>
+            <option>$2,500+ per month</option>
+            <option>Not sure / varies a lot</option>
+            <option>Not applicable – no paid ads</option>
+          </select>
+        </div>
+
+        <!-- Q46 -->
+        <div class="form-row">
+          <label>Q46. What are your main growth goals for the next 12 months?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="growth_goals[]" value="More right customers" /> Get more of the right kind of customers</label>
+            <label><input type="checkbox" name="growth_goals[]" value="Keep booked" /> Keep schedules/crews fully booked</label>
+            <label><input type="checkbox" name="growth_goals[]" value="New service/location" /> Launch a new service or location</label>
+            <label><input type="checkbox" name="growth_goals[]" value="Improve online reputation" /> Improve online reputation and reviews</label>
+            <label><input type="checkbox" name="growth_goals[]" value="Upgrade brand" /> Look more professional / upgrade our brand</label>
+            <label><input type="checkbox" name="growth_goals[]" value="Save time with automation" /> Save time by automating admin work</label>
+            <label><input type="checkbox" name="growth_goals[]" value="Get ready to hire" /> Get ready to hire or grow the team</label>
+            <label><input type="checkbox" name="growth_goals[]" value="Other" /> Other (I will explain later)</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- G. Tech Ownership, Integration & Readiness -->
+      <fieldset>
+        <legend>G. Tech Ownership, Integration & Readiness</legend>
+
+        <!-- Q47 -->
+        <div class="form-row">
+          <label for="q47">Q47. Who currently “owns” your technology decisions?</label>
+          <select id="q47" name="tech_owner">
+            <option value="">Select one...</option>
+            <option>Me (owner / operator)</option>
+            <option>Another manager on my team</option>
+            <option>An external IT / marketing partner</option>
+            <option>Shared between a few people</option>
+            <option>No one really “owns” it right now</option>
+          </select>
+        </div>
+
+        <!-- Q48 -->
+        <div class="form-row">
+          <label for="q48">Q48. How connected are your systems today?</label>
+          <select id="q48" name="systems_connected">
+            <option value="">Select one...</option>
+            <option>Very connected – most tools talk to each other</option>
+            <option>Somewhat connected – a few key integrations</option>
+            <option>Mostly separate – lots of manual copy/paste</option>
+            <option>Completely separate – everything is standalone</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+
+        <!-- Q49 -->
+        <div class="form-row">
+          <label for="q49">Q49. Have you worked with an IT, web, or marketing company before?</label>
+          <select id="q49" name="worked_with_it_company">
+            <option value="">Select one...</option>
+            <option>Yes – currently working with one</option>
+            <option>Yes – we worked with one in the past</option>
+            <option>No – we’ve always handled everything ourselves</option>
+            <option>Not sure / can’t remember</option>
+          </select>
+        </div>
+
+        <!-- Q50 -->
+        <div class="form-row">
+          <label for="q50">Q50. What level of support are you mainly looking for now?</label>
+          <select id="q50" name="support_level">
+            <option value="">Select one...</option>
+            <option>One-time project (get us set up, then we maintain it)</option>
+            <option>Ongoing partner to manage most of it for us</option>
+            <option>Coaching/support so we can do more ourselves</option>
+            <option>Not sure – I need guidance</option>
+          </select>
+        </div>
+
+        <!-- Q51 -->
+        <div class="form-row">
+          <label for="q51">Q51. When would you ideally like to make changes or improvements?</label>
+          <select id="q51" name="timeline">
+            <option value="">Select one...</option>
+            <option>Right away (next 1–2 months)</option>
+            <option>Soon (next 3–6 months)</option>
+            <option>This year (next 6–12 months)</option>
+            <option>Just exploring options / no fixed timeline</option>
+          </select>
+        </div>
+
+        <!-- Q52 -->
+        <div class="form-row">
+          <label for="q52">Q52. How would you describe your comfort level with technology?</label>
+          <select id="q52" name="tech_comfort">
+            <option value="">Select one...</option>
+            <option>Very comfortable – I enjoy learning new tools</option>
+            <option>Comfortable – I can learn with some guidance</option>
+            <option>Not very comfortable – I prefer things simple and handled for me</option>
+            <option>I avoid tech where possible</option>
+          </select>
+        </div>
+
+        <!-- Q53 -->
+        <div class="form-row">
+          <label for="q53">Q53. Is there anything else we should know about your business, history, or goals?</label>
+          <textarea id="q53" name="extra_notes"></textarea>
+        </div>
+      </fieldset>
+
+      <button type="submit">Submit Assessment</button>
+    </form>
+  </div>
+</body>
+</html>
